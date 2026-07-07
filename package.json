@@ -1,0 +1,21 @@
+{
+  "name": "function-calling-vs-rag-example",
+  "version": "1.0.0",
+  "description": "Exemplo lado a lado de function calling e RAG para a mesma pergunta: dado vivo consultado por tool versus conhecimento estatico recuperado por similaridade, com roteamento por intencao.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js"
+  },
+  "keywords": [
+    "function-calling",
+    "tool-use",
+    "rag",
+    "real-time-data",
+    "anthropic",
+    "intent-routing"
+  ],
+  "author": "Joao Victor Souza",
+  "license": "MIT"
+}
